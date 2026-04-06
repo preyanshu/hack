@@ -1,0 +1,13 @@
+digraph mq_target {
+  rankdir=LR;
+  node [shape=box, style=rounded];
+  "APP0K" -> "WL6EX2C" [label="owned_by"];
+  "APP8A" -> "WL6EX2C" [label="owned_by"];
+  "CGW" -> "QM_CARD_A" [label="owned_by"];
+  "FRD" -> "QM_FRAUD" [label="owned_by"];
+  "LEDGER" -> "QM_LEDGER" [label="owned_by"];
+  "PPACME" -> "WL6ER2D" [label="owned_by"];
+  "PPCSM" -> "WL6ER2D" [label="owned_by"];
+  "QM_CARD_A" -> "QM_FRAUD" [label="demand=2.0,hops=1"];
+  "QM_FRAUD" -> "QM_LEDGER" [label="demand=2.0,hops=1"];
+}

@@ -1,0 +1,15 @@
+{
+  "safe_to_provision": false,
+  "violations": [
+    {
+      "apps": [
+        "APP0K",
+        "APP8A"
+      ],
+      "issue": "mixed_pci_and_non_pci",
+      "qm": "WL6EX2C",
+      "severity": "high"
+    }
+  ],
+  "warnings": []
+}

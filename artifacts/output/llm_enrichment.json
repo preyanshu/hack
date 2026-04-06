@@ -1,0 +1,111 @@
+{
+  "engine": "mock_llm",
+  "note": "Replace mock_llm_enrich_application with a Gemini API call later; keep the prompt and JSON contract unchanged.",
+  "results": {
+    "APP0K": {
+      "app_id": "APP0K",
+      "canonical_app_name": "Mainframe",
+      "canonical_business_domain": "TECHCT",
+      "confidence": 0.92,
+      "inferred_neighborhood": "Core Banking",
+      "inferred_risk_level": "critical",
+      "inferred_role": "consumer",
+      "reasoning": [
+        "Observed producer_count=0 and consumer_count=1, so inferred role is consumer.",
+        "Dominant business context is TECHCT; dominant neighborhood is Core Banking.",
+        "Most frequently observed queue manager is WL6EX2C, used only as a soft hint."
+      ],
+      "suggested_qm_hint": "WL6EX2C"
+    },
+    "APP8A": {
+      "app_id": "APP8A",
+      "canonical_app_name": "Full App Retire Mainframe",
+      "canonical_business_domain": "TECHCT",
+      "confidence": 0.92,
+      "inferred_neighborhood": "Consumer Lending",
+      "inferred_risk_level": "high",
+      "inferred_role": "producer",
+      "reasoning": [
+        "Observed producer_count=1 and consumer_count=0, so inferred role is producer.",
+        "Dominant business context is TECHCT; dominant neighborhood is Consumer Lending.",
+        "Most frequently observed queue manager is WL6EX2C, used only as a soft hint."
+      ],
+      "suggested_qm_hint": "WL6EX2C"
+    },
+    "CGW": {
+      "app_id": "CGW",
+      "canonical_app_name": "Card Switch",
+      "canonical_business_domain": "PAYMENTS",
+      "confidence": 0.92,
+      "inferred_neighborhood": "Payments",
+      "inferred_risk_level": "critical",
+      "inferred_role": "producer",
+      "reasoning": [
+        "Observed producer_count=1 and consumer_count=0, so inferred role is producer.",
+        "Dominant business context is PAYMENTS; dominant neighborhood is Payments.",
+        "Most frequently observed queue manager is QM_CARD_A, used only as a soft hint."
+      ],
+      "suggested_qm_hint": "QM_CARD_A"
+    },
+    "FRD": {
+      "app_id": "FRD",
+      "canonical_app_name": "Fraud Platform",
+      "canonical_business_domain": "PAYMENTS",
+      "confidence": 0.92,
+      "inferred_neighborhood": "Payments",
+      "inferred_risk_level": "critical",
+      "inferred_role": "producer_consumer",
+      "reasoning": [
+        "Observed producer_count=1 and consumer_count=1, so inferred role is producer_consumer.",
+        "Dominant business context is PAYMENTS; dominant neighborhood is Payments.",
+        "Most frequently observed queue manager is QM_FRAUD, used only as a soft hint."
+      ],
+      "suggested_qm_hint": "QM_FRAUD"
+    },
+    "LEDGER": {
+      "app_id": "LEDGER",
+      "canonical_app_name": "Ledger Platform",
+      "canonical_business_domain": "PAYMENTS",
+      "confidence": 0.92,
+      "inferred_neighborhood": "Payments",
+      "inferred_risk_level": "critical",
+      "inferred_role": "consumer",
+      "reasoning": [
+        "Observed producer_count=0 and consumer_count=1, so inferred role is consumer.",
+        "Dominant business context is PAYMENTS; dominant neighborhood is Payments.",
+        "Most frequently observed queue manager is QM_LEDGER, used only as a soft hint."
+      ],
+      "suggested_qm_hint": "QM_LEDGER"
+    },
+    "PPACME": {
+      "app_id": "PPACME",
+      "canonical_app_name": "Private Paas",
+      "canonical_business_domain": "TECHCCBT",
+      "confidence": 0.92,
+      "inferred_neighborhood": "Wholesale Banking",
+      "inferred_risk_level": "medium",
+      "inferred_role": "consumer",
+      "reasoning": [
+        "Observed producer_count=0 and consumer_count=1, so inferred role is consumer.",
+        "Dominant business context is TECHCCBT; dominant neighborhood is Wholesale Banking.",
+        "Most frequently observed queue manager is WL6ER2D, used only as a soft hint."
+      ],
+      "suggested_qm_hint": "WL6ER2D"
+    },
+    "PPCSM": {
+      "app_id": "PPCSM",
+      "canonical_app_name": "Wholesale Sales",
+      "canonical_business_domain": "TECHCCBT",
+      "confidence": 0.92,
+      "inferred_neighborhood": "Wholesale Banking",
+      "inferred_risk_level": "medium",
+      "inferred_role": "producer",
+      "reasoning": [
+        "Observed producer_count=1 and consumer_count=0, so inferred role is producer.",
+        "Dominant business context is TECHCCBT; dominant neighborhood is Wholesale Banking.",
+        "Most frequently observed queue manager is WL6ER2D, used only as a soft hint."
+      ],
+      "suggested_qm_hint": "WL6ER2D"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "contradictions": [],
+  "input_quality_score": 1.0,
+  "missing_field_counts": {},
+  "record_count": 8,
+  "required_columns": [
+    "Discrete Queue Name",
+    "PrimaryAppRole"
+  ],
+  "safe_to_optimize": true,
+  "severe_issue_count": 0,
+  "warnings": [
+    "App FRD acts as both producer and consumer; treated as bi-directional."
+  ]
+}

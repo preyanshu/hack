@@ -1,0 +1,9 @@
+Discrete Queue Name,ProducerName,ConsumerName,Primary App Full Name,PrimaryAppDisp,PrimaryAppRole,Primary Neighborhood,Primary Data Classification,PCI,Enterprise Critical Payment App,queue_manager_name,app_id,line_of_business,remote_q_mgr_name,remote_q_name,xmit_q_name
+PAYMENT.REQUEST,HSC - Wholesale Sales & Integration,PP Acme VMS,HSC - Wholesale Sales & Integration,Wholesale Sales,Producer,Wholesale Banking,Internal Use,No,No,WL6ER2D,PPCSM,TECHCCBT,WL6ER2D,PAYMENT.REQUEST.RMT,OK.WL6ER2D
+PAYMENT.REQUEST,HSC - Wholesale Sales & Integration,PP Acme VMS,PP Acme VMS,Private PaaS,Consumer,Wholesale Banking,Internal Use,No,No,WL6ER2D,PPACME,TECHCCBT,WL6ER2D,PAYMENT.REQUEST.RMT,OK.WL6ER2D
+LOAN.DECISION,DFCore - HUFY MPDWW,ODCN JU,DFCore - HUFY MPDWW,Full App Retire Mainframe,Producer,Consumer Lending,Confidential,No,No,WL6EX2C,APP8A,TECHCT,WQ26,LOAN.DECISION.XA21,OK.WQ26
+LOAN.DECISION,DFCore - HUFY MPDWW,ODCN JU,ODCN JU,Mainframe,Consumer,Core Banking,Confidential,Yes,No,WL6EX2C,APP0K,TECHCT,WQ26,LOAN.DECISION.XA21,OK.WQ26
+CARD.CLEARING,Card Gateway,Fraud Engine,Card Gateway,Card Switch,Producer,Payments,Highly Confidential,Yes,Yes,QM_CARD_A,CGW,PAYMENTS,QM_FRAUD,CARD.CLEARING.R,TO.FRAUD
+CARD.CLEARING,Card Gateway,Fraud Engine,Fraud Engine,Fraud Platform,Consumer,Payments,Highly Confidential,Yes,Yes,QM_FRAUD,FRD,PAYMENTS,QM_FRAUD,CARD.CLEARING.R,TO.FRAUD
+CARD.CLEARING,Fraud Engine,Ledger Core,Fraud Engine,Fraud Platform,Producer,Payments,Highly Confidential,Yes,Yes,QM_FRAUD,FRD,PAYMENTS,QM_LEDGER,CARD.APPROVED.R,TO.LEDGER
+CARD.CLEARING,Fraud Engine,Ledger Core,Ledger Core,Ledger Platform,Consumer,Payments,Highly Confidential,Yes,Yes,QM_LEDGER,LEDGER,PAYMENTS,QM_LEDGER,CARD.APPROVED.R,TO.LEDGER

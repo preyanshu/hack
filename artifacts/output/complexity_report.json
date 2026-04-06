@@ -1,0 +1,32 @@
+{
+  "as_is": {
+    "app_count": 7,
+    "avg_hops": 1.0,
+    "channel_edges": 4,
+    "composite_score": 41.0,
+    "cycle_edges": 0,
+    "demand_edges": 4,
+    "graph_density": 0.2,
+    "isolated_apps": 0,
+    "layer": "as_is",
+    "max_fan_out": 1,
+    "ownership_fragmentation": 0,
+    "qm_count": 5,
+    "security_crossings": 4
+  },
+  "target": {
+    "app_count": 7,
+    "avg_hops": 0.5,
+    "channel_edges": 2,
+    "composite_score": 16.5,
+    "cycle_edges": 0,
+    "demand_edges": 4,
+    "graph_density": 0.1,
+    "isolated_apps": 0,
+    "layer": "target",
+    "max_fan_out": 1,
+    "ownership_fragmentation": 0,
+    "qm_count": 5,
+    "security_crossings": 0
+  }
+}
