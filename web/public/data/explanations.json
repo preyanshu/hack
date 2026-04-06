@@ -1,0 +1,371 @@
+{
+  "assignments": [
+    {
+      "alternatives": {
+        "QM_PPCSM": 0.8999999999999999,
+        "WL6ER2D": -5.6
+      },
+      "app_id": "PPCSM",
+      "app_name": "Wholesale Sales",
+      "assigned_qm": "WL6ER2D",
+      "rationale": [
+        "Assigned exactly one queue manager to satisfy the 1-QM-per-app constraint: WL6ER2D.",
+        "Observed queue managers for the app: ['WL6ER2D'].",
+        "Dominant neighborhood: Wholesale Banking, line of business: TECHCCBT.",
+        "Inbound demand=0.0, outbound demand=2.0.",
+        "LLM enrichment used as a soft signal only: role=producer, risk=medium, confidence=0.92."
+      ],
+      "score": -5.6,
+      "score_breakdown": {
+        "QM_PPCSM": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": 0.0,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": 0.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        },
+        "WL6ER2D": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": -1.5,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": -5.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        }
+      }
+    },
+    {
+      "alternatives": {
+        "QM_PPACME": 0.8999999999999999,
+        "WL6ER2D": -5.6
+      },
+      "app_id": "PPACME",
+      "app_name": "Private PaaS",
+      "assigned_qm": "WL6ER2D",
+      "rationale": [
+        "Assigned exactly one queue manager to satisfy the 1-QM-per-app constraint: WL6ER2D.",
+        "Observed queue managers for the app: ['WL6ER2D'].",
+        "Dominant neighborhood: Wholesale Banking, line of business: TECHCCBT.",
+        "Inbound demand=2.0, outbound demand=0.0.",
+        "LLM enrichment used as a soft signal only: role=consumer, risk=medium, confidence=0.92."
+      ],
+      "score": -5.6,
+      "score_breakdown": {
+        "QM_PPACME": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": 0.0,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": 0.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        },
+        "WL6ER2D": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": -1.5,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": -5.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        }
+      }
+    },
+    {
+      "alternatives": {
+        "QM_APP8A": 0.8999999999999999,
+        "WL6EX2C": -2.1
+      },
+      "app_id": "APP8A",
+      "app_name": "Full App Retire Mainframe",
+      "assigned_qm": "WL6EX2C",
+      "rationale": [
+        "Assigned exactly one queue manager to satisfy the 1-QM-per-app constraint: WL6EX2C.",
+        "Observed queue managers for the app: ['WL6EX2C'].",
+        "Dominant neighborhood: Consumer Lending, line of business: TECHCT.",
+        "Inbound demand=0.0, outbound demand=2.0.",
+        "LLM enrichment used as a soft signal only: role=producer, risk=high, confidence=0.92."
+      ],
+      "score": -2.1,
+      "score_breakdown": {
+        "QM_APP8A": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": 0.0,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": 0.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        },
+        "WL6EX2C": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": -1.5,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 2.5,
+          "reuse_bonus": -5.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 1.0
+        }
+      }
+    },
+    {
+      "alternatives": {
+        "QM_APP0K": 0.8999999999999999,
+        "WL6EX2C": -5.6
+      },
+      "app_id": "APP0K",
+      "app_name": "Mainframe",
+      "assigned_qm": "WL6EX2C",
+      "rationale": [
+        "Assigned exactly one queue manager to satisfy the 1-QM-per-app constraint: WL6EX2C.",
+        "Observed queue managers for the app: ['WL6EX2C'].",
+        "Dominant neighborhood: Core Banking, line of business: TECHCT.",
+        "Inbound demand=2.0, outbound demand=0.0.",
+        "LLM enrichment used as a soft signal only: role=consumer, risk=critical, confidence=0.92."
+      ],
+      "score": -5.6,
+      "score_breakdown": {
+        "QM_APP0K": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": 0.0,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": 0.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        },
+        "WL6EX2C": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": -1.5,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": -5.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        }
+      }
+    },
+    {
+      "alternatives": {
+        "QM_CARD_A": -5.6,
+        "QM_CGW": 0.8999999999999999
+      },
+      "app_id": "CGW",
+      "app_name": "Card Switch",
+      "assigned_qm": "QM_CARD_A",
+      "rationale": [
+        "Assigned exactly one queue manager to satisfy the 1-QM-per-app constraint: QM_CARD_A.",
+        "Observed queue managers for the app: ['QM_CARD_A'].",
+        "Dominant neighborhood: Payments, line of business: PAYMENTS.",
+        "Inbound demand=0.0, outbound demand=2.0.",
+        "LLM enrichment used as a soft signal only: role=producer, risk=critical, confidence=0.92."
+      ],
+      "score": -5.6,
+      "score_breakdown": {
+        "QM_CARD_A": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": -1.5,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": -5.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        },
+        "QM_CGW": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": 0.0,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": 0.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        }
+      }
+    },
+    {
+      "alternatives": {
+        "QM_FRAUD": -4.7,
+        "QM_FRD": 1.7999999999999998
+      },
+      "app_id": "FRD",
+      "app_name": "Fraud Platform",
+      "assigned_qm": "QM_FRAUD",
+      "rationale": [
+        "Assigned exactly one queue manager to satisfy the 1-QM-per-app constraint: QM_FRAUD.",
+        "Observed queue managers for the app: ['QM_FRAUD'].",
+        "Dominant neighborhood: Payments, line of business: PAYMENTS.",
+        "Inbound demand=2.0, outbound demand=2.0.",
+        "LLM enrichment used as a soft signal only: role=producer_consumer, risk=critical, confidence=0.92."
+      ],
+      "score": -4.7,
+      "score_breakdown": {
+        "QM_FRAUD": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.6,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": -1.5,
+          "load_term": 1.2,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": -5.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        },
+        "QM_FRD": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.6,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": 0.0,
+          "load_term": 1.2,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": 0.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        }
+      }
+    },
+    {
+      "alternatives": {
+        "QM_LEDGER": -5.6
+      },
+      "app_id": "LEDGER",
+      "app_name": "Ledger Platform",
+      "assigned_qm": "QM_LEDGER",
+      "rationale": [
+        "Assigned exactly one queue manager to satisfy the 1-QM-per-app constraint: QM_LEDGER.",
+        "Observed queue managers for the app: ['QM_LEDGER'].",
+        "Dominant neighborhood: Payments, line of business: PAYMENTS.",
+        "Inbound demand=2.0, outbound demand=0.0.",
+        "LLM enrichment used as a soft signal only: role=consumer, risk=critical, confidence=0.92."
+      ],
+      "score": -5.6,
+      "score_breakdown": {
+        "QM_LEDGER": {
+          "capacity_penalty": 0.0,
+          "communication_penalty": 0.3,
+          "dispersion_penalty": 0.0,
+          "domain_penalty": 0.0,
+          "llm_hint_bonus": -1.5,
+          "load_term": 0.6,
+          "missing_lob_penalty": 0.0,
+          "missing_neighborhood_penalty": 0.0,
+          "neighborhood_penalty": 0.0,
+          "reuse_bonus": -5.0,
+          "risk_penalty": 0.0,
+          "security_penalty": 0.0
+        }
+      }
+    }
+  ],
+  "channels": [
+    {
+      "demand": 2.0,
+      "receiver_channel": "QM_FRAUD.QM_CARD_A",
+      "sender_channel": "QM_CARD_A.QM_FRAUD",
+      "source_qm": "QM_CARD_A",
+      "target_qm": "QM_FRAUD"
+    },
+    {
+      "demand": 2.0,
+      "receiver_channel": "QM_LEDGER.QM_FRAUD",
+      "sender_channel": "QM_FRAUD.QM_LEDGER",
+      "source_qm": "QM_FRAUD",
+      "target_qm": "QM_LEDGER"
+    }
+  ],
+  "policy": {
+    "safe_to_provision": false,
+    "violations": [
+      {
+        "apps": [
+          "APP0K",
+          "APP8A"
+        ],
+        "issue": "mixed_pci_and_non_pci",
+        "qm": "WL6EX2C",
+        "severity": "high"
+      }
+    ],
+    "warnings": []
+  },
+  "summary": {
+    "as_is_complexity": 41.0,
+    "channel_reduction": 2,
+    "complexity_reduction": 24.5,
+    "fragmentation_reduction": 0,
+    "target_complexity": 16.5
+  },
+  "validation": {
+    "contradictions": [],
+    "input_quality_score": 1.0,
+    "missing_field_counts": {},
+    "record_count": 8,
+    "required_columns": [
+      "Discrete Queue Name",
+      "PrimaryAppRole"
+    ],
+    "safe_to_optimize": true,
+    "severe_issue_count": 0,
+    "warnings": [
+      "App FRD acts as both producer and consumer; treated as bi-directional."
+    ]
+  }
+}
